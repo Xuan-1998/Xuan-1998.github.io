@@ -1,0 +1,12 @@
+---
+layout: base
+title: Page not found
+permalink: /404.html
+noindex: true
+---
+{%- assign N = site.data.text.notfound -%}
+<div class="container sec">
+  <h2>{{ N.title }}</h2>
+  <hr>
+  <p>{{ N.body }} <a href="{{ '/' | relative_url }}">{{ N.home }}</a></p>
+</div>

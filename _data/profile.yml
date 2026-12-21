@@ -1,0 +1,86 @@
+name: Xuan Jiang
+email: xuanj@mit.edu
+
+links:
+  scholar: https://scholar.google.com/citations?user=YiUWYl0AAAAJ&hl=en
+  github: https://github.com/Xuan-1998
+  x: https://x.com/Xuan04263449
+  linkedin: https://www.linkedin.com/in/xuan-jiang-0494a7192/
+  instagram: https://www.instagram.com/jax199835/
+  reef: https://github.com/Human-Agent-Society/reef
+  reef_prs: https://github.com/Human-Agent-Society/reef/pulls?q=is%3Apr+author%3AXuan-1998
+  coral: https://github.com/Human-Agent-Society/CORAL
+  coral_paper: https://arxiv.org/abs/2604.01658
+  coral_prs: https://github.com/Human-Agent-Society/CORAL/pulls?q=is%3Apr+author%3AXuan-1998
+  lpsim: https://github.com/Xuan-1998/LPSim
+  bilibili: https://space.bilibili.com/1900783
+  substack: https://xuanxuan98.substack.com/
+  substack_subscribe: https://xuanxuan98.substack.com/subscribe
+
+# Followers of the Bilibili channel in "Earlier Work" on the misc page, October 2026.
+bilibili_followers: 354755
+
+# Not shown on the page. The Mac's daily Scholar sync rewrites items 2 and 3 (citations, h-index),
+# so keep this list in place: years in AI since 2019, citations, h-index, papers, merged reef/CORAL PRs.
+stats:
+  - 7
+  - 409
+  - 11
+  - 26
+  - 30
+
+reviewing:
+  journals:
+    - IEEE Transactions on Intelligent Transportation Systems
+    - IEEE Transactions on Industrial Informatics
+    - Scientific Reports
+    - Frontiers in Psychology
+  conferences:
+    - ICLR 2026
+    - ICML 2026
+    - CVPR 2026
+    - ECCV 2026
+    - COLM 2026
+    - NeurIPS 2025
+    - AAAI 2025
+    - ITSC 2025
+    - TRB Annual Meeting 2025
+
+# Students I have mentored. "now" is where each student is now.
+mentees:
+  - name: Yuhan Tang
+    url: https://scholar.google.com/citations?user=SrVt6pgAAAAJ&hl=en
+    now: MIT, Ph.D. student
+  - name: Yibo Zhao
+    url: https://yibozh.github.io/
+    now: UIUC, Ph.D. student working on coding agents
+  - name: Lucas Huang
+    url: https://www.linkedin.com/in/lucas-wang-85aa6b329/
+    now: Yale University
+  - name: Junzhe Cao
+    url: https://www.linkedin.com/in/junzhecao/
+    now: ETH Zurich, ESOP Scholar 2024
+  - name: Xinkai Zou
+    url: https://scholar.google.com/citations?user=cHQSO10AAAAJ&hl=en
+    now: UCSD, CS master's
+  - name: Jiaying Li
+    url: https://www.linkedin.com/in/jiaying-li-537950233/
+    now: CMU, CS master's
+  - name: Luze Sun
+    url: https://www.linkedin.com/in/luze-sun-45624a1b7/
+    now: Northeastern University, CS Ph.D. student
+  - name: Jieying Zhang
+    url: https://www.linkedin.com/in/jz560/
+    now: Duke, ECE master's
+  - name: Jiaying Yang
+    url: https://air.berkeley.edu/jiaying-yang/
+    now: UC Berkeley
+  - name: Aditya Mohan
+    url: https://www.linkedin.com/in/aditya-mohan-usa/
+    now: Purdue University, CS undergraduate
+  - name: Jerry Liang
+    url: https://www.linkedin.com/in/jerryliang/
+    now: UC Berkeley
+  - name: Cy Xie
+    url: https://air.berkeley.edu/cy-xie/
+    now: De Anza College, CS undergraduate

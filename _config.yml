@@ -1,0 +1,15 @@
+title: Xuan Jiang's Homepage
+description: Xuan Jiang is a UC Berkeley Ph.D. and MIT Research Affiliate working on mixture-of-experts fine-tuning, compression, GPU communication for expert parallelism, and self-evolving agents.
+url: "https://xuan-1998.github.io"
+baseurl: ""
+timezone: America/Los_Angeles
+lang: en
+
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
