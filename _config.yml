@@ -1,0 +1,15 @@
+title: Xuan Jiang's Homepage
+description: Xuan Jiang studies how to make thousands of GPUs run as one. Sr. HPC/AI Engineer at AWS Annapurna Labs, UC Berkeley Ph.D., MIT Research Affiliate.
+url: "https://xuan-1998.github.io"
+baseurl: ""
+timezone: America/Los_Angeles
+lang: en
+
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
